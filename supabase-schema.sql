@@ -50,8 +50,8 @@ CREATE TRIGGER trigger_users_updated_at
 -- IMPORTANTE: Troque a senha após o primeiro acesso!
 INSERT INTO users (oab_number, password_hash, full_name, is_admin)
 VALUES (
-  'ADMIN1',
-  '$2b$10$placeholder_change_this',
+  '010101',
+  '131618',
   'Administrador Principal',
   TRUE
 ) ON CONFLICT (oab_number) DO NOTHING;
